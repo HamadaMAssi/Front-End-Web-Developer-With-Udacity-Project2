@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Hamada Assi Portfolio</title>
+    <link rel="stylesheet" href="dist/main.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body id="body">
+    <!-- Skip link for accessibility -->
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+<header class="header">
+  <div class="logo">Hamada Assi</div>
+
+  <!-- Hamburger -->
+  <div class="burger" aria-label="Toggle navigation menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- nav -->
+  <nav class="navbar" role="navigation" aria-label="Main Navigation">
+    <ul class="nav-links">
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+    <main id="main">
+      <!-- Bio Section -->
+      <section id="bio" class="bio">
+        <div class="bio__container">
+          <div class="bio__image">
+            <img
+              src="img/profile-placeholder.jpg"
+              alt="Hamada Assi profile image"
+            />
+          </div>
+          <div class="bio__content">
+            <h1 class="bio__title">Hamada Assi's Web Development Portfolio</h1>
+            <p class="bio__text">
+              I'm a passionate web developer with experience in front-end
+              technologies. I love creating responsive and accessible websites.
+            </p>
+            <div class="bio__buttons">
+              <a href="#latest-projects" class="btn btn-primary"
+                >View Projects</a
+              >
+              <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Latest Projects Section -->
+      <section id="latest-projects" class="latest-projects">
+        <h2 class="latest-projects__title">Latest Projects</h2>
+        <div class="latest-projects__cards">
+          <article class="project-card">
+            <img src="img/project1.png" alt="Screenshot of Project One" />
+            <h3 class="project-card__title">Project One</h3>
+            <p class="project-card__desc">Short description of project one.</p>
+          </article>
+
+          <article class="project-card">
+            <img src="img/project2.png" alt="Screenshot of Project Two" />
+            <h3 class="project-card__title">Project Two</h3>
+            <p class="project-card__desc">Short description of project two.</p>
+          </article>
+
+          <article class="project-card">
+            <img src="img/project3.png" alt="Screenshot of Project Three" />
+            <h3 class="project-card__title">Project Three</h3>
+            <p class="project-card__desc">
+              Short description of project three.
+            </p>
+          </article>
+        </div>
+
+        <div class="latest-projects__button">
+          <a href="#all-projects" class="btn btn-primary">View All Projects</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; Hamada Assi 2025</p>
+    </footer>
+
+    <script src="js/navbar.js"></script>
+  </body>
+</html>
